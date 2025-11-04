@@ -1,0 +1,9 @@
+reactant_a,reactant_b,product_c,product_d,free_energy_barrier
+A,,B,,83.5
+B,,A,,121.0
+B,,C,,78.2
+C,,B,,100.0
+C,,D,,72.8
+D,,C,,95.0
+A,B,,C,85.3
+C,,A,B,92.1
